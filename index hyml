@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>My beautiful page</title>
+  </head>
+<style>
+  body{background-color:#080b12;
+  color:white;
+  font-family:Arial;
+  text-align:center;}
+  h1{color:#4da6ff;
+     font-size:35px;}
+  p{color:#cccccc;
+  font-size:18px;
+  }
+  button{background-color:#1769aa;
+  color:white;
+  font-size:17px;
+  border-radius:10px;
+  padding:12px 25px;
+  
+  
+  }
+</style>
+  <body>
+    <h1>رسالة إلى قلبك</h1>
+    <p>  «يا ساهر العين..
+أما آن للعين من راحةٍ بعد؟ أما آن للقلب من هدوءٍ يُشبه الطَّمأنة؟ أن تهدأ قليلًا رغم ما فيك من أحمال؟ لن أُزَيّن لك الأمر، لن أخدعك بمقولةٍ لحظيّة، لكنّي أؤمن -والإيمان قوّة الفتى- أنّ الصّعب بالله يَسهُل، وأنّ شدائد الأيّام تصنع أهلها، كلّ الذي ضاقَ "يومًا" لن يكون "دومًا"، فلكلّ شِدّةٍ مُدّة».  .</p>
+    <button>تفائل!</button>
+  </body>
+  
+</html>
